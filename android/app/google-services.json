@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "74994720654",
+    "firebase_url": "https://assessment-2-c7339-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "assessment-2-c7339",
+    "storage_bucket": "assessment-2-c7339.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74994720654:android:acdb24a584421aeaa9cedf",
+        "android_client_info": {
+          "package_name": "com.example.assessment_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuQr1ULqUQoKCF85zUhYiuKOnPsk63cPk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
